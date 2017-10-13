@@ -32,3 +32,12 @@ Follow-up
 * SAAS = pluralsight, 
 * Action: make a list of who fits each of the three. set up meeting with people to ask what it is like.
 ------------------
+* Specialization is important. real estate lawyer for divorce? i think not. 
+* specialization is not the language you develop in. it doesn't talk about what you can actually do. it's like talking about a hammer. worried about pigeonholding? specialization generally opens up opportunities.
+* what is a specialty? 
+* stack specialties, layer specialties, embedded systems, operating systems?, mobile application or specific mobile, printer language, platform/framework specialization mostly around very expensive frameworks like SAP
+* picking specialty: pain points, things you solved in last job, what kind of questions do you answer most, stack overflow questions i would answer. make as specific as possible
+* John Papa: Silverlight to SPAs
+* T-shape, have broad base, but have a specific area in that base to deeply specialize. can't be broad base in all things, will have a branch somewhere
+* List all kinds of specific developments you can do. List what you have done. Job search the job specialzations to see if it is specific enough or not
+--------------------------
