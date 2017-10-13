@@ -85,4 +85,7 @@ Corporate Ladder
 * Set 15 minute timer and must focus on task, then can break or keep moving forward. perdomo. gets momentum
 * Loneliness - join software development group, gym 3xweek, coffee shop, conference geek talk release. skype/hangouts, coworking spaces
 * Fake it till you make it with technology you don't know.  Act as if and learn. It's common, not everyone knows everything.
-* Hire a resume writer
+* Hire a resume writer "Information Technology Resume Service" on SP.com, consider graphics designer to make it pop
+* Ask recruiters for opinion about resume and if it works. check on services.  See beautiful resumes on SP.com/ss(something)
+* Pat Flynn - Smart Passive Income .com
+* Fiverr - Uplift freelancer
