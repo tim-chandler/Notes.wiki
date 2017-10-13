@@ -75,3 +75,14 @@ Corporate Ladder
 * Keep raising rates until the client says "no". If they never say no, it's too low.
 * Action: Who can use my services, create email template. Point out my value instead of what i can do technically, send to small portion of list, alter template, send out again, etc.
 * I will teach you to be rich - blog, Book: The Lean Startup
+* YCombinator - accelerator program
+---------------------------------
+* WFH: Time management - 
+* Self motivation: See "Drive" by daniel pink - lacking this is unsolvable
+* Schedule and routine is important, fixed schedule per week and routine
+* Have time box for getting work done is good. develop routine and habit
+* Remove distractions, willpower won't do it. remove TV
+* Set 15 minute timer and must focus on task, then can break or keep moving forward. perdomo. gets momentum
+* Loneliness - join software development group, gym 3xweek, coffee shop, conference geek talk release. skype/hangouts, coworking spaces
+* Fake it till you make it with technology you don't know.  Act as if and learn. It's common, not everyone knows everything.
+* Hire a resume writer
