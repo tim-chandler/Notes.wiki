@@ -54,5 +54,12 @@ Corporate Ladder
 * Visibility: make a list of everything i did during the day. send out a message at end of week. "weekly report", and include why it is important. allowed you to look productive without bragging. also good for reviews. Be a problem solver, instead of a problem announcer
 * Action: How to take more visible in current job. what is plan to educate self on, one skill over next year. what to do in next week to take on more responsibility
 ---------------------
-Book: The War of Art
-Pro vs Amateur - showing up, overcome vices, etc.
+* Book: The War of Art
+* Pro vs Amateur - showing up, overcome vices, etc.
+---------------------
+* Book: The Power of Habit
+* Bob Martin - Saying No article
+* Secrets of the Millionaire Mind
+* Action: How to build habits, what are my good ones, what are my bad ones?
+-----------------------
+* Start work on the side first before quitting
