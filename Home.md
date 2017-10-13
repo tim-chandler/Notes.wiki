@@ -31,3 +31,4 @@ Follow-up
 * Book took 3-4 months and could have made him no money
 * SAAS = pluralsight, 
 * Action: make a list of who fits each of the three. set up meeting with people to ask what it is like.
+------------------
