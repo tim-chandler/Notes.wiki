@@ -24,4 +24,10 @@ Follow-up
 * Right now finding a job. read blogs, read tech books, develop network now, read/comment on blogs, get to know recruiters, practice interviews even when not looking
 * Action: make list of companies i would like to work for, and who i know there. start stalking the people at those companies. find user group in area and introduce myself
 ---------------
-asdf
+* working as employee - stable, benefits, no freedom, 
+* book recommendation: Anti-Fragile (cab driver)
+* independent consultant - trades one boss for many bosses. set own hours, freedom to choose jobs if you can be picky, they expect to reach you and expect work done predictably. this is the cab driver. gives highest earning potential. $300/hour or more, 600+ now for him, no glass ceiling. won't make a fortune immediately, rarely 40 hours per week billed, lots of time spent looking for clients and overhead,
+* Entrepreneur - no stability, but super max potential, creates own business product with their own software skills. allows you to put time in now that pays in the future (as opposed to lots per hour)
+* Book took 3-4 months and could have made him no money
+* SAAS = pluralsight, 
+* Action: make a list of who fits each of the three. set up meeting with people to ask what it is like.
