@@ -50,3 +50,9 @@ Follow-up
 * Action: make list of companies you worked for or are in area and identify where they fit in.
 ---------------------
 Corporate Ladder
+* taking responsibility: take on the projects nobody wants to take this. responsibility > money choice. also mentoring
+* Visibility: make a list of everything i did during the day. send out a message at end of week. "weekly report", and include why it is important. allowed you to look productive without bragging. also good for reviews. Be a problem solver, instead of a problem announcer
+* Action: How to take more visible in current job. what is plan to educate self on, one skill over next year. what to do in next week to take on more responsibility
+---------------------
+Book: The War of Art
+Pro vs Amateur - showing up, overcome vices, etc.
