@@ -63,3 +63,13 @@ Corporate Ladder
 * Action: How to build habits, what are my good ones, what are my bad ones?
 -----------------------
 * Start work on the side first before quitting
+* Track your time when you work for yourself. 4 hours per day is about right even though harder than ever
+* Book: So Good They Can't Ignore You
+* Getting work is a numbers game, need to keep putting yourself out there.
+* In-bound marketing - best way to do this.  Blog is great,
+* On blog get their email to eventually convert them to customers, podcasts, run your own podcast, speaking, etc.
+* In-bound marketing takes time to build
+* Self-employment tax (covered by employer partly). $50 may be $65 after translation, need book-keeper, legal, power, etc, booking time. $75-100 is needed really.  Generally about double your rate.
+* Freelancer: $100-self employed, non-billable, etc.  Need to determine what the market can support
+* Focus on what your work is worth for the client, as opposed to as a commodity. Focus on what you can save client, or increase their revenue.
+* 
