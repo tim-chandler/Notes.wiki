@@ -72,4 +72,6 @@ Corporate Ladder
 * Self-employment tax (covered by employer partly). $50 may be $65 after translation, need book-keeper, legal, power, etc, booking time. $75-100 is needed really.  Generally about double your rate.
 * Freelancer: $100-self employed, non-billable, etc.  Need to determine what the market can support
 * Focus on what your work is worth for the client, as opposed to as a commodity. Focus on what you can save client, or increase their revenue.
-* 
+* Keep raising rates until the client says "no". If they never say no, it's too low.
+* Action: Who can use my services, create email template. Point out my value instead of what i can do technically, send to small portion of list, alter template, send out again, etc.
+* I will teach you to be rich - blog, Book: The Lean Startup
