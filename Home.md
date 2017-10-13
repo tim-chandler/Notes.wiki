@@ -41,3 +41,12 @@ Follow-up
 * T-shape, have broad base, but have a specific area in that base to deeply specialize. can't be broad base in all things, will have a branch somewhere
 * List all kinds of specific developments you can do. List what you have done. Job search the job specialzations to see if it is specific enough or not
 --------------------------
+* Figure out what size of company you want to look for
+* Small companies and start-ups: rapid growth, fast to profit or goal, many hats, less defined roles. energy/excitement
+* Don't choose start-up just for stock option. do it because you like building
+* Medium sized: most are like this. have been around, have business, but not momentum to make fortune 500. more stable than large in many ways.  pace is a bit slower, slow and steady is best. Risk averse. Won't get bleeding edge stuff
+* Large companies: deep company cultures, fancy CEOs you'll never meet, lots of procedure and process. lots of interviews, must conform. cowboys/renegades not wanted. opportunities - lots of good training opportunities, career guidance, have opportunities to work on really large stuff. easy to go off the radar. complex political systems, hard to avoid.
+* Internal software development vs the product being software. the second is more tech growth. also more AGILE
+* Action: make list of companies you worked for or are in area and identify where they fit in.
+---------------------
+Corporate Ladder
