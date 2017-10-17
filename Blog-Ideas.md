@@ -64,3 +64,5 @@ LDLT (Learn, Do, Learn, Teach)
 * Teach by blog post, youtube, talk to spouse
 * This will reveal things you didn't understand, and also point out things you misunderstood.
 * Blog post, youtube video, tutorial, online forum
+
+11. Do steps 7-10 for each module you defined in step 5.
