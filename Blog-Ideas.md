@@ -37,4 +37,30 @@
 * Basketball coach making cuts to the team for varsity game
 * Look at amazon reviews
 
-7. 
+LDLT (Learn, Do, Learn, Teach)
+7. Learn enough to get started (not everything)
+* Hello world version.
+* Don't go too far, just the minimal amount to get started and learn
+* Skim info, don't deep read
+8. Play around!
+* Fun but scary. No rules, unbounded, etc.
+* It's totally important.  Kid's approach to learning
+* It's okay to not know what you're doing
+* You'll develop plenty of questions as you play
+* Don't worry about outcomes.  Create a small project. Write down questions
+9. Learn enough to do something useful
+* Curiosity
+* Learning should be fascinating, not boring
+* Try to answer your questions you have.
+* Learn about module in depth, go through resources
+* Go back and play if you need to
+* You don't have to consume all the resources. No gold sticker
+* Review success criteria in step 3.
+10. Teach
+* Ben Franklin "Involve me and I learn"
+* Avoid Self doubt - 
+* Being one step ahead of student is just fine
+* It makes you organize the information
+* Teach by blog post, youtube, talk to spouse
+* This will reveal things you didn't understand, and also point out things you misunderstood.
+* Blog post, youtube video, tutorial, online forum
